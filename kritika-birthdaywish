@@ -1,0 +1,46 @@
+index.html
+<!DOCTYPE html>
+<html>
+<head>
+<title>Happy Birthday Kritika 🎉</title>
+
+<style>
+body {
+background: black;
+color: #00ffcc;
+font-family: monospace;
+text-align: center;
+padding-top: 100px;
+}
+
+h1 {
+font-size: 40px;
+animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+from {text-shadow: 0 0 10px #00ffcc;}
+to {text-shadow: 0 0 30px #00ffcc;}
+}
+</style>
+
+</head>
+
+<body>
+
+<h2>Initializing Kritika Appreciation Protocol...</h2>
+<p>Loading Sweetness Module...</p>
+<p>Loading Support System...</p>
+<p>Installing Deadline Extension Patch...</p>
+<p>Compiling Positivity Engine...</p>
+<p>Kindness Level: 100%</p>
+<p>Patience: Unlimited</p>
+<p>Support Given: ∞</p>
+<p>Bad Moods Detected: 0</p>
+
+<h1>🎉 Happy Birthday Kritika 🎉</h1>
+
+<p>Best Manager v1.0 Successfully Running</p>
+
+</body>
+</html>
